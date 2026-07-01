@@ -6,7 +6,7 @@
 
 <h1 align="center"> Sobre mim </h1>
 
-<h3 align=center>Profissional com experiência em Suporte Técnico, atuando na resolução de problemas e no atendimento eficiente ao cliente. Em transição para a área de Desenvolvimento e Dados, com base sólida em redes, sistemas operacionais, SQL e linguagens como Python e JavaScript. Busco oportunidades em Suporte Técnico ou Desenvolvimento Fullstack/Dados, onde possa aplicar minhas habilidades, evoluir tecnicamente e contribuir para a melhoria contínua dos processos e da operação.</h3>
+<h3 align=center>Desenvolvedor Fullstack com experiência em Python, Django, FastAPI e React, atuando no desenvolvimento de aplicações web modernas com foco em arquitetura robusta e boas práticas. Atualmente integro a equipe de desenvolvimento da TrensRJ, onde contribuo com projetos reais de software. Tenho experiência prática com autenticação JWT, filas assíncronas com RabbitMQ e Celery, integrações com APIs externas e deploy em cloud. Certificado AWS Cloud Practitioner e em constante evolução técnica.</h3>
 <br>
 <div align="center">
  <img width="100" height="100" alt="Image" src="https://github.com/user-attachments/assets/15211520-22d9-415d-9041-303a3d3b68f9" />
