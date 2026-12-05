@@ -17,7 +17,7 @@
 
 ## Sobre mim
 
-Sou formado em Análise e Desenvolvimento de Sistemas (2022–2024) e estou cursando Engenharia de Software (2025–2027). Atualmente sou estagiário de Desenvolvimento de Software na **TrensRJ**, desde janeiro de 2026, trabalhando com React, TypeScript, Tailwind, SharePoint / SPFx, C# / .NET e microserviços em Python.
+Sou formado em Análise e Desenvolvimento de Sistemas (2022–2024) e estou cursando Engenharia de Software (2025–2027). Atualmente sou estagiário de Desenvolvimento de Software na **TrensRJ**, desde janeiro de 2026, trabalhando com React, TypeScript, Tailwind, SharePoint / SPFx e C# / .NET, além de atuar como ponto focal na análise técnica de TI de projetos com empresas terceiras.
 
 Desenvolvedor Fullstack com foco em aplicações web modernas, arquitetura robusta e boas práticas. Minha stack principal é **Python, Django, Django REST Framework, FastAPI e React**, e também trabalho com **C# / .NET e TypeScript**.
 
