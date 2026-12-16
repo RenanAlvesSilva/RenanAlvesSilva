@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Stack ticker">
+  <rect width="1200" height="64" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="1198" height="62" rx="13" fill="none" stroke="#30363d"/>
+  <defs>
+    <clipPath id="clip"><rect x="18" y="8" width="1164" height="48" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="2">
+    <g fill="#f0f6fc">
+      <text x="0" y="41">PYTHON <tspan fill="#a3e635">•</tspan> C# / .NET <tspan fill="#a3e635">•</tspan> TYPESCRIPT <tspan fill="#a3e635">•</tspan> REACT <tspan fill="#a3e635">•</tspan> DJANGO <tspan fill="#a3e635">•</tspan> FASTAPI <tspan fill="#a3e635">•</tspan> AWS <tspan fill="#a3e635">•</tspan> DOCKER <tspan fill="#a3e635">•</tspan> POSTGRESQL <tspan fill="#a3e635">•</tspan>&#160;</text>
+      <text x="1420" y="41">PYTHON <tspan fill="#a3e635">•</tspan> C# / .NET <tspan fill="#a3e635">•</tspan> TYPESCRIPT <tspan fill="#a3e635">•</tspan> REACT <tspan fill="#a3e635">•</tspan> DJANGO <tspan fill="#a3e635">•</tspan> FASTAPI <tspan fill="#a3e635">•</tspan> AWS <tspan fill="#a3e635">•</tspan> DOCKER <tspan fill="#a3e635">•</tspan> POSTGRESQL <tspan fill="#a3e635">•</tspan>&#160;</text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1420 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
