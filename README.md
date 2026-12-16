@@ -2,11 +2,11 @@
 
 <img src="./assets/profile-bw.jpg" alt="Renan Alves" width="320" />
 
-# RENAN ALVES
+<img src="./assets/hero.svg" alt="Renan Alves, FullStack Developer" width="100%" />
 
-### FullStack Developer
-
-[LinkedIn](https://www.linkedin.com/in/renan-alves-silva) / [Portfólio](https://renan-alves.netlify.app/) / [GitHub](https://github.com/RenanAlvesSilva)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renan-alves-silva)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-a3e635?style=for-the-badge&logo=About.me&logoColor=black)](https://renan-alves.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RenanAlvesSilva)
 
 <img src="./assets/stack-ticker.svg" alt="Python, C#/.NET, TypeScript, React, Django, FastAPI, AWS, Docker e PostgreSQL" width="100%" />
 
